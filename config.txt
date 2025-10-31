@@ -1,0 +1,234 @@
+LastSessions<|||>1<|||>Mysql
+LastActiveSession<|||>1<|||>Mysql
+ColWidths_connform.ListSessions<|||>1<|||>163,50,50,50,50,50,10
+ColsVisible_connform.ListSessions<|||>1<|||>0,1,4,6
+ColPositions_connform.ListSessions<|||>1<|||>0,1,2,3,4,5,6
+ColSort_connform.ListSessions<|||>1<|||>0,0
+FileDialogEncoding_MainForm<|||>3<|||>0
+MainWinOnMonitor<|||>3<|||>0
+ColWidths_MainForm.ListDatabases<|||>1<|||>150,80,50,50,50,50,50,50,50,50,120
+ColsVisible_MainForm.ListDatabases<|||>1<|||>0,1,2,3,4,5,6,7,8,9,10
+ColPositions_MainForm.ListDatabases<|||>1<|||>0,1,2,3,4,5,6,7,8,9,10
+ColSort_MainForm.ListDatabases<|||>1<|||>0,0
+ColWidths_MainForm.ListVariables<|||>1<|||>160,200,316
+ColsVisible_MainForm.ListVariables<|||>1<|||>0,1,2
+ColPositions_MainForm.ListVariables<|||>1<|||>0,1,2
+ColSort_MainForm.ListVariables<|||>1<|||>0,0
+ColWidths_MainForm.ListStatus<|||>1<|||>160,316,100,100
+ColsVisible_MainForm.ListStatus<|||>1<|||>0,1,2,3
+ColPositions_MainForm.ListStatus<|||>1<|||>0,1,2,3
+ColSort_MainForm.ListStatus<|||>1<|||>0,0
+ColWidths_MainForm.ListProcesses<|||>1<|||>70,80,80,80,80,50,50,190
+ColsVisible_MainForm.ListProcesses<|||>1<|||>0,1,2,3,4,5,6,7
+ColPositions_MainForm.ListProcesses<|||>1<|||>0,1,2,3,4,5,6,7
+ColSort_MainForm.ListProcesses<|||>1<|||>0,1
+ColWidths_MainForm.ListCommandStats<|||>1<|||>120,100,100,100,256
+ColsVisible_MainForm.ListCommandStats<|||>1<|||>0,1,2,3,4
+ColPositions_MainForm.ListCommandStats<|||>1<|||>0,1,2,3,4
+ColSort_MainForm.ListCommandStats<|||>1<|||>1,1
+ColWidths_MainForm.ListTables<|||>1<|||>120,70,70,120,120,70,100,50,70,70,70,70,70,90,120,70,70,70,50
+ColsVisible_MainForm.ListTables<|||>1<|||>0,1,2,3,4,5,6,18
+ColPositions_MainForm.ListTables<|||>1<|||>0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18
+ColSort_MainForm.ListTables<|||>1<|||>0,0
+TableFilter<|||>1<|||>ped<{{{><}}}>
+ColWidths_frmTableEditor.listColumns<|||>1<|||>45,100,156,90,60,65,50,119,130,140,100,100,50,50
+ColsVisible_frmTableEditor.listColumns<|||>1<|||>0,1,2,3,4,5,6,7,8,9,10,11,12,13
+ColPositions_frmTableEditor.listColumns<|||>1<|||>0,1,2,3,4,5,6,7,8,9,10,11,12,13
+ColSort_frmTableEditor.listColumns<|||>1<|||>-1,0
+ColWidths_frmTableEditor.treeIndexes<|||>1<|||>231,100,80,120,80
+ColsVisible_frmTableEditor.treeIndexes<|||>1<|||>0,1,2,3,4
+ColPositions_frmTableEditor.treeIndexes<|||>1<|||>0,1,2,3,4
+ColSort_frmTableEditor.treeIndexes<|||>1<|||>-1,0
+ColWidths_frmTableEditor.listForeignKeys<|||>1<|||>196,80,100,80,80,81
+ColsVisible_frmTableEditor.listForeignKeys<|||>1<|||>0,1,2,3,4,5
+ColPositions_frmTableEditor.listForeignKeys<|||>1<|||>0,1,2,3,4,5
+ColSort_frmTableEditor.listForeignKeys<|||>1<|||>-1,0
+ColWidths_frmTableEditor.listCheckConstraints<|||>1<|||>200,417
+ColsVisible_frmTableEditor.listCheckConstraints<|||>1<|||>0,1
+ColPositions_frmTableEditor.listCheckConstraints<|||>1<|||>0,1
+ColSort_frmTableEditor.listCheckConstraints<|||>1<|||>-1,0
+MainWinWidth<|||>3<|||>1265
+MainWinHeight<|||>3<|||>1016
+SessionManager_WindowLeft<|||>3<|||>1009
+SessionManager_WindowTop<|||>3<|||>127
+MainWinLeft<|||>3<|||>1283
+MainWinTop<|||>3<|||>52
+FontSize<|||>3<|||>12
+querymemoheight<|||>3<|||>315
+dbtreewidth<|||>3<|||>367
+MainWinMaximized<|||>3<|||>1
+SQL Attr Comment Foreground<|||>3<|||>8023636
+SQL Attr Comment Background<|||>3<|||>536870911
+SQL Attr Comment Style<|||>3<|||>2
+SQL Attr ConditionalComment Foreground<|||>3<|||>12108397
+SQL Attr ConditionalComment Background<|||>3<|||>536870911
+SQL Attr ConditionalComment Style<|||>3<|||>2
+SQL Attr ConsoleOutput Foreground<|||>3<|||>536870911
+SQL Attr ConsoleOutput Background<|||>3<|||>536870911
+SQL Attr ConsoleOutput Style<|||>3<|||>5
+SQL Attr DataType Foreground<|||>3<|||>11829830
+SQL Attr DataType Background<|||>3<|||>536870911
+SQL Attr DataType Style<|||>3<|||>2
+SQL Attr DefaultPackages Foreground<|||>3<|||>536870911
+SQL Attr DefaultPackages Background<|||>3<|||>536870911
+SQL Attr DefaultPackages Style<|||>3<|||>1
+SQL Attr DelimitedIdentifier Foreground<|||>3<|||>12632256
+SQL Attr DelimitedIdentifier Background<|||>3<|||>536870911
+SQL Attr DelimitedIdentifier Style<|||>3<|||>0
+SQL Attr Exception Foreground<|||>3<|||>536870911
+SQL Attr Exception Background<|||>3<|||>536870911
+SQL Attr Exception Style<|||>3<|||>2
+SQL Attr Function Foreground<|||>3<|||>15780518
+SQL Attr Function Background<|||>3<|||>536870911
+SQL Attr Function Style<|||>3<|||>2
+SQL Attr Identifier Foreground<|||>3<|||>12632256
+SQL Attr Identifier Background<|||>3<|||>536870911
+SQL Attr Identifier Style<|||>3<|||>0
+SQL Attr Key Foreground<|||>3<|||>6053069
+SQL Attr Key Background<|||>3<|||>536870911
+SQL Attr Key Style<|||>3<|||>2
+SQL Attr Number Foreground<|||>3<|||>12632256
+SQL Attr Number Background<|||>3<|||>536870911
+SQL Attr Number Style<|||>3<|||>0
+SQL Attr PLSQL-ReservedWord Foreground<|||>3<|||>6053069
+SQL Attr PLSQL-ReservedWord Background<|||>3<|||>536870911
+SQL Attr PLSQL-ReservedWord Style<|||>3<|||>0
+SQL Attr ProcName Foreground<|||>3<|||>536870911
+SQL Attr ProcName Background<|||>3<|||>536870911
+SQL Attr ProcName Style<|||>3<|||>0
+SQL Attr Space Foreground<|||>3<|||>536870911
+SQL Attr Space Background<|||>3<|||>536870911
+SQL Attr Space Style<|||>3<|||>0
+SQL Attr SQLPlus-Command Foreground<|||>3<|||>536870911
+SQL Attr SQLPlus-Command Background<|||>3<|||>536870911
+SQL Attr SQLPlus-Command Style<|||>3<|||>1
+SQL Attr String Foreground<|||>3<|||>12632256
+SQL Attr String Background<|||>3<|||>536870911
+SQL Attr String Style<|||>3<|||>0
+SQL Attr Symbol Foreground<|||>3<|||>12632256
+SQL Attr Symbol Background<|||>3<|||>536870911
+SQL Attr Symbol Style<|||>3<|||>0
+SQL Attr TableName Foreground<|||>3<|||>12632256
+SQL Attr TableName Background<|||>3<|||>536870911
+SQL Attr TableName Style<|||>3<|||>0
+SQL Attr Variable Foreground<|||>3<|||>7064575
+SQL Attr Variable Background<|||>3<|||>536870911
+SQL Attr Variable Style<|||>3<|||>0
+SQLColMatchingBraceForeground<|||>1<|||>$0028EFFF
+SQLColMatchingBraceBackground<|||>1<|||>$004D513B
+Theme<|||>1<|||>Glow
+FieldColor_Numeric<|||>3<|||>16750469
+FieldColor_Real<|||>3<|||>13663613
+FieldColor_Text<|||>3<|||>7591283
+FieldColor_Binary<|||>3<|||>13203071
+FieldColor_Datetime<|||>3<|||>7566281
+FieldColor_Spatial<|||>3<|||>13553267
+FieldColor_Other<|||>3<|||>7586241
+FieldEditor_Set<|||>3<|||>1
+PromptSaveFileOnTabClose<|||>3<|||>0
+IconPack<|||>1<|||>Icons8
+ThemePreviewWidth<|||>3<|||>1378
+ThemePreviewHeight<|||>3<|||>567
+ThemePreviewTop<|||>3<|||>171
+ThemePreviewLeft<|||>3<|||>77
+FontName<|||>1<|||>JetBrainsMono NFM
+LogSQL<|||>3<|||>0
+TabWidth<|||>3<|||>2
+PreferencesWindowWidth<|||>3<|||>1420
+SQLFile0<|||>1<|||>C:\Users\IvanKunstlerDev\AppData\Roaming\HeidiSQL\Backups\query-tab-2025-09-27_22-19-38-282.sql
+Servers\Aquapuel\SessionCreated<|||>1<|||>2025-04-05 15:32:17
+Servers\Aquapuel\Host<|||>1<|||>aquapuel.ddns.net
+Servers\Aquapuel\WindowsAuth<|||>3<|||>0
+Servers\Aquapuel\CleartextPluginEnabled<|||>3<|||>0
+Servers\Aquapuel\User<|||>1<|||>yamanil
+Servers\Aquapuel\Password<|||>1<|||>5B4B634C5673275C574F77375C47795A2
+Servers\Aquapuel\LoginPrompt<|||>3<|||>0
+Servers\Aquapuel\Port<|||>1<|||>3306
+Servers\Aquapuel\NetType<|||>3<|||>0
+Servers\Aquapuel\Compressed<|||>3<|||>0
+Servers\Aquapuel\LocalTimeZone<|||>3<|||>0
+Servers\Aquapuel\QueryTimeout<|||>3<|||>30
+Servers\Aquapuel\KeepAlive<|||>3<|||>20
+Servers\Aquapuel\FullTableStatus<|||>3<|||>1
+Servers\Aquapuel\Databases<|||>1<|||>
+Servers\Aquapuel\Library<|||>1<|||>libmariadb.dll
+Servers\Aquapuel\Comment<|||>1<|||>
+Servers\Aquapuel\StartupScriptFilename<|||>1<|||>
+Servers\Aquapuel\TreeBackground<|||>3<|||>536870911
+Servers\Aquapuel\SSHtunnelActive<|||>3<|||>0
+Servers\Aquapuel\SshExecutable<|||>1<|||>
+Servers\Aquapuel\SSHtunnelHost<|||>1<|||>
+Servers\Aquapuel\SSHtunnelHostPort<|||>3<|||>22
+Servers\Aquapuel\SSHtunnelUser<|||>1<|||>
+Servers\Aquapuel\SSHtunnelPassword<|||>1<|||>6
+Servers\Aquapuel\SSHtunnelTimeout<|||>3<|||>4
+Servers\Aquapuel\SSHtunnelPrivateKey<|||>1<|||>
+Servers\Aquapuel\SSHtunnelPort<|||>3<|||>3307
+Servers\Aquapuel\SSL_Active<|||>3<|||>0
+Servers\Aquapuel\SSL_Key<|||>1<|||>
+Servers\Aquapuel\SSL_Cert<|||>1<|||>
+Servers\Aquapuel\SSL_CA<|||>1<|||>
+Servers\Aquapuel\SSL_Cipher<|||>1<|||>
+Servers\Aquapuel\SSL_Verification<|||>3<|||>2
+Servers\Aquapuel\IgnoreDatabasePattern<|||>1<|||>
+Servers\Aquapuel\LogFileDdl<|||>3<|||>0
+Servers\Aquapuel\LogFileDml<|||>3<|||>0
+Servers\Aquapuel\LogFilePath<|||>1<|||>C:\Users\IvanKunstlerDev\AppData\Roaming\HeidiSQL\Logs\%session\%db\%y%m%d.sql
+Servers\Aquapuel\ServerVersionFull<|||>1<|||>8.0.39 - MySQL Community Server - GPL
+Servers\Aquapuel\ConnectCount<|||>3<|||>2
+Servers\Aquapuel\ServerVersion<|||>3<|||>80039
+Servers\Aquapuel\LastConnect<|||>1<|||>2025-04-12 16:56:23
+Servers\Aquapuel\lastUsedDB<|||>1<|||>yamanil
+Servers\Aquapuel\QueryHistory\1<|||>1<|||>2025-04-05 15:34:09|yamanil|141|SELECT * FROM cobranzas_cuenta_corriente WHERE id_repartidor = 9 AND fecha = CURDATE()
+Servers\Aquapuel\QueryHistory\2<|||>1<|||>2025-04-12 16:57:13|yamanil|188|SELECT *<{{{><}}}>FROM pedidoshh AS p<{{{><}}}>WHERE p.FECHA = CURDATE();
+Servers\Aquapuel\QueryHistory\3<|||>1<|||>2025-04-12 16:57:39|yamanil|188|SELECT *<{{{><}}}>FROM pedidoshh AS p<{{{><}}}>WHERE p.FECHA = CURDATE()<{{{><}}}>AND p.IDREPARTIDOR = 17;
+Servers\Aquapuel\QueryHistory\4<|||>1<|||>2025-04-12 16:57:55|yamanil|172|SELECT *<{{{><}}}>FROM pedidoshh AS p<{{{><}}}>WHERE p.FECHA = CURDATE()<{{{><}}}>AND p.IDREPARTIDOR = 9;
+Servers\Aquapuel\QueryHistory\5<|||>1<|||>2025-04-12 16:58:00|yamanil|188|SELECT *<{{{><}}}>FROM pedidoshh AS p<{{{><}}}>WHERE p.FECHA = CURDATE()<{{{><}}}>AND p.IDREPARTIDOR = 4;
+Servers\Aquapuel\QueryHistory\6<|||>1<|||>2025-04-12 16:58:49|yamanil|203|SELECT *<{{{><}}}>FROM pedidoshh AS p<{{{><}}}>WHERE p.FECHA = 20250409<{{{><}}}>AND p.IDREPARTIDOR = 9;
+Servers\Mysql\SessionCreated<|||>1<|||>2025-03-18 17:38:11
+Servers\Mysql\Host<|||>1<|||>127.0.0.1
+Servers\Mysql\WindowsAuth<|||>3<|||>0
+Servers\Mysql\CleartextPluginEnabled<|||>3<|||>0
+Servers\Mysql\User<|||>1<|||>root
+Servers\Mysql\Password<|||>1<|||>2
+Servers\Mysql\LoginPrompt<|||>3<|||>0
+Servers\Mysql\Port<|||>1<|||>3306
+Servers\Mysql\NetType<|||>3<|||>0
+Servers\Mysql\Compressed<|||>3<|||>0
+Servers\Mysql\LocalTimeZone<|||>3<|||>0
+Servers\Mysql\QueryTimeout<|||>3<|||>30
+Servers\Mysql\KeepAlive<|||>3<|||>20
+Servers\Mysql\FullTableStatus<|||>3<|||>1
+Servers\Mysql\Databases<|||>1<|||>
+Servers\Mysql\Library<|||>1<|||>libmariadb.dll
+Servers\Mysql\Comment<|||>1<|||>
+Servers\Mysql\StartupScriptFilename<|||>1<|||>
+Servers\Mysql\TreeBackground<|||>3<|||>536870911
+Servers\Mysql\SSHtunnelActive<|||>3<|||>0
+Servers\Mysql\SshExecutable<|||>1<|||>plink.exe
+Servers\Mysql\SSHtunnelHost<|||>1<|||>
+Servers\Mysql\SSHtunnelHostPort<|||>3<|||>22
+Servers\Mysql\SSHtunnelUser<|||>1<|||>
+Servers\Mysql\SSHtunnelPassword<|||>1<|||>4
+Servers\Mysql\SSHtunnelTimeout<|||>3<|||>4
+Servers\Mysql\SSHtunnelPrivateKey<|||>1<|||>
+Servers\Mysql\SSHtunnelPort<|||>3<|||>3307
+Servers\Mysql\SSL_Active<|||>3<|||>0
+Servers\Mysql\SSL_Key<|||>1<|||>
+Servers\Mysql\SSL_Cert<|||>1<|||>
+Servers\Mysql\SSL_CA<|||>1<|||>
+Servers\Mysql\SSL_Cipher<|||>1<|||>
+Servers\Mysql\SSL_Verification<|||>3<|||>2
+Servers\Mysql\IgnoreDatabasePattern<|||>1<|||>
+Servers\Mysql\LogFileDdl<|||>3<|||>0
+Servers\Mysql\LogFileDml<|||>3<|||>0
+Servers\Mysql\LogFilePath<|||>1<|||>C:\Users\IvanKunstlerDev\AppData\Roaming\HeidiSQL\Logs\%session\%db\%y%m%d.sql
+Servers\Mysql\RefusedCount<|||>3<|||>8
+Servers\Mysql\ServerVersionFull<|||>1<|||>8.0.39 - MySQL Community Server - GPL
+Servers\Mysql\ConnectCount<|||>3<|||>8
+Servers\Mysql\ServerVersion<|||>3<|||>80039
+Servers\Mysql\LastConnect<|||>1<|||>2025-10-30 22:14:32
+Servers\Mysql\lastUsedDB<|||>1<|||>aquapuel
+Servers\Mysql\historial_pruebas|historial_bidones\Sort<|||>1<|||>0_tipo|
+Servers\Mysql\QueryHistory\31<|||>1<|||>2025-09-25 20:07:20|glix_mobile_dev|0|CREATE DATABASE glix_mobile_dev;<{{{><}}}>USE glix_mobile_dev;
+Servers\Mysql\QueryHistory\1<|||>1<|||>2025-09-27 22:20:21|glix_mobile_dev|16|CREATE DATABASE glix_mobile_test;
